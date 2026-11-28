@@ -1956,6 +1956,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "river-sounds-55-breathing",
+      "id": "lz5fTy4bukE",
+      "kind": "session",
+      "title": "River Sounds for Tinnitus + 5-5 Breathing (1 Hour)",
+      "label": "5-5 breathing",
+      "description": "Spend an hour beside a moonlit river. Follow the line as it rises for five seconds and falls for five seconds, or let the water play on its own. There are brief spoken instructions at the beginning and a few words at the end. The rest of the hour is river sound.",
+      "uploadDate": "2026-11-28T19:14:58Z",
+      "duration": "PT1H1S",
+      "seconds": 3601,
+      "poster": "/images/videos/river-sounds-55-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "nature-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
