@@ -1974,6 +1974,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "deep-brown-46-breathing",
+      "id": "IpebDjPJ60k",
+      "kind": "session",
+      "title": "Deep Brown Noise for Tinnitus - 1 Hour with 4-6 Breathing",
+      "label": "Deep Brown, one hour",
+      "description": "An hour of low brown noise from Colors of Calm, with a ring over moonlit dunes. Breathe in for four seconds and out for six, or listen at your own pace.",
+      "uploadDate": "2026-11-30T01:29:41Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/deep-brown-46-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "noise-colors"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
