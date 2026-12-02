@@ -1992,6 +1992,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "crickets-21-breathing",
+      "id": "1TpdPl9WUGk",
+      "kind": "session",
+      "title": "Cricket Sounds for Tinnitus - 1 Hour with 2:1 Breathing",
+      "label": "Crickets, 2:1 breathing",
+      "description": "An hour of crickets on a summer night, with a dial to breathe by - in for four, slowly out for eight. Set the sound just below your tinnitus, so you can still faintly hear it, or let it play and breathe at your own pace.",
+      "uploadDate": "2026-12-02T01:26:01Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/crickets-21-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "nature-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
