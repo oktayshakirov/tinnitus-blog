@@ -2010,6 +2010,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "soft-white-66-breathing",
+      "id": "znDdDIVk2JE",
+      "kind": "session",
+      "title": "Soft White Noise for Tinnitus - 1 Hour with 6-6 Breathing",
+      "label": "Silver Veil, one hour",
+      "description": "An hour of soft white noise from Colors of Calm, with a breathing circle in a birch forest. Breathe in for six seconds and out for six, or listen at your own pace.",
+      "uploadDate": "2026-12-04T14:04:01Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/soft-white-66-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "noise-colors"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
