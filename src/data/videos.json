@@ -2028,6 +2028,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "ocean-waves-box-breathing",
+      "id": "v4mayrXrM44",
+      "kind": "session",
+      "title": "Ocean Waves for Tinnitus - 1 Hour with Box Breathing",
+      "label": "Harmonious Waves, one hour",
+      "description": "An hour of ocean waves from Water Sound Therapy, with a breathing dial on a calm shore at night. Breathe in for four, hold for four, out for four and hold for four, or listen at your own pace.",
+      "uploadDate": "2026-12-07T21:43:42Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/ocean-waves-box-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "water-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
