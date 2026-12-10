@@ -2046,6 +2046,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "grey-noise-478-breathing",
+      "id": "5c7G0AUjpPo",
+      "kind": "session",
+      "title": "Grey Noise for Tinnitus - 1 Hour with 4-7-8 Breathing",
+      "label": "Grey Balance, one hour",
+      "description": "An hour of grey noise from Colors of Calm, with a breathing line by a stone cairn on a still lake. Breathe in for four, hold for seven and out for eight, or listen at your own pace.",
+      "uploadDate": "2026-12-10T20:07:31Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/grey-noise-478-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "noise-colors"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
