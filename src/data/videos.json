@@ -2064,6 +2064,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "babbling-brook-46-breathing",
+      "id": "Xk4v9ROlvrQ",
+      "kind": "session",
+      "title": "Babbling Brook for Tinnitus - 1 Hour with 4-6 Breathing",
+      "label": "Mystic Brook, one hour",
+      "description": "An hour of babbling brook from Water Sound Therapy, with a breathing line over clear water and river stones. Breathe in for four and out for six, or listen at your own pace.",
+      "uploadDate": "2026-12-15T13:14:40Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/babbling-brook-46-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "water-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
