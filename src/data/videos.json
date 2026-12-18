@@ -2082,6 +2082,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "crackling-fireplace-444-breathing",
+      "id": "CPQ_G9Tx62w",
+      "kind": "session",
+      "title": "Crackling Fireplace for Tinnitus - 1 Hour with Triangle Breathing",
+      "label": "Flickering Quiet, one hour",
+      "description": "An hour beside a crackling fireplace from Fireside Harmony, with a clock to breathe by. Breathe in for four, hold for four and out for four, or listen at your own pace.",
+      "uploadDate": "2026-12-18T15:15:38Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/crackling-fireplace-444-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "fire-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
