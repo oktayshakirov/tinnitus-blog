@@ -2100,6 +2100,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "bird-sounds-sigh-breathing",
+      "id": "ZO05kNq4ARE",
+      "kind": "session",
+      "title": "Bird Sounds for Tinnitus - 1 Hour with the Physiological Sigh",
+      "label": "Tree Top Tunes, one hour",
+      "description": "An hour of birdsong from Feathered Tunes, with a circle to breathe by over a treetop at first light. Breathe in, take a short second breath on top, then a long breath out, or listen at your own pace.",
+      "uploadDate": "2026-12-21T18:50:58Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/bird-sounds-sigh-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "bird-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
