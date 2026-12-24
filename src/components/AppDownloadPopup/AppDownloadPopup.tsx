@@ -6,7 +6,6 @@ import type { IconType } from 'react-icons';
 import {
   FaTimes,
   FaMobile,
-  FaStar,
   FaShieldAlt,
   FaThLarge,
   FaBell,
@@ -253,17 +252,6 @@ const AppDownloadPopup = ({ isApp = false }: AppDownloadPopupProps) => {
                 <p id="popup-description">
                   Exclusive features not on the website
                 </p>
-                <div
-                  className="rating-section"
-                  aria-label="4.9 out of 5 stars rating"
-                >
-                  <div className="stars" aria-hidden="true">
-                    {[...Array(5)].map((_, i) => (
-                      <Icon key={i} icon={FaStar} size={12} />
-                    ))}
-                  </div>
-                  <span className="rating-text">4.9/5 rating</span>
-                </div>
               </div>
             </div>
             <StyledCloseButton onClick={handleClose} aria-label="Close popup">

@@ -122,23 +122,6 @@ export const StyledPopupHeader = styled(Box)`
         color: ${theme.palette.text.secondary};
         margin: 0 0 ${theme.spacing(1)} 0;
       }
-
-      .rating-section {
-        display: flex;
-        align-items: center;
-        gap: ${theme.spacing(1)};
-        margin-top: ${theme.spacing(0.5)};
-
-        .stars {
-          display: flex;
-          color: ${theme.palette.primary.main};
-        }
-
-        .rating-text {
-          font-size: ${theme.spacing(1.5)};
-          color: ${theme.palette.text.secondary};
-        }
-      }
     }
   `}
 `;

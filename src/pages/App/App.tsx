@@ -7,9 +7,6 @@ import { Typography, Box } from '@mui/material';
 import {
   FaHeadphones,
   FaRegClock,
-  FaStar,
-  FaUser,
-  FaQuoteLeft,
   FaBookReader,
   FaBrain,
   FaLightbulb,
@@ -21,15 +18,11 @@ import {
   StyledContainer,
   HeaderSection,
   FeatureItem,
-  ReviewsSection,
-  ReviewsGrid,
-  ReviewCard,
   FeaturesGrid,
   FeatureBox,
   FeaturesSection,
   CallToActionSection,
 } from './App.styled';
-import Rating from '@mui/material/Rating';
 import Link from '@components/Link/NextLink';
 import Icon from '@components/Icon';
 
@@ -43,14 +36,6 @@ interface Feature {
 interface KeyFeature {
   icon: React.ReactNode;
   title: string;
-}
-
-interface Review {
-  name: string;
-  location: string;
-  rating: number;
-  text: string;
-  date: string;
 }
 
 const SectionTitle = ({
@@ -167,30 +152,6 @@ const KEY_FEATURES: KeyFeature[] = [
   },
 ];
 
-const REVIEWS: Review[] = [
-  {
-    name: 'Sarah Mitchell',
-    location: 'New York, USA',
-    rating: 5,
-    text: "This app has completely transformed how I cope with tinnitus. The soundscapes are incredibly effective, and the mindfulness exercises have become part of my daily routine. Couldn't recommend it more!",
-    date: '2 weeks ago',
-  },
-  {
-    name: 'David Thompson',
-    location: 'London, UK',
-    rating: 5,
-    text: 'After trying numerous solutions, TinnitusHelp.me has been a game-changer. The educational content helped me understand my condition better, and the relaxation techniques actually work.',
-    date: '1 month ago',
-  },
-  {
-    name: 'Maria Garcia',
-    location: 'Barcelona, Spain',
-    rating: 5,
-    text: "I've been using this app for 6 months now, and my quality of life has improved significantly. The variety of sounds and the ability to customize them to my needs is fantastic.",
-    date: '3 months ago',
-  },
-];
-
 const App = ({}: Props) => {
   return (
     <>
@@ -271,56 +232,9 @@ const App = ({}: Props) => {
               solutions.
             </Typography>
 
-            <Box
-              sx={{
-                display: 'flex',
-                gap: 1.5,
-                alignItems: 'center',
-                justifyContent: 'center',
-                mb: 4,
-              }}
-            >
-              <Box sx={{ display: 'flex', alignItems: 'center' }}>
-                <Icon
-                  icon={FaStar}
-                  style={{ color: '#FFD700', marginRight: '4px' }}
-                />
-                <Typography sx={{ fontWeight: 'bold' }}>4.9/5</Typography>
-              </Box>
-              <Typography color="text.secondary" sx={{ fontSize: '0.9rem' }}>
-                |
-              </Typography>
-              <Typography color="text.secondary" sx={{ fontSize: '0.9rem' }}>
-                Available Worldwide
-              </Typography>
-            </Box>
-
-            <Box
-              sx={{
-                p: 2,
-                background: 'rgba(255,255,255,0.05)',
-                borderRadius: '10px',
-                border: '1px solid rgba(255,255,255,0.1)',
-                maxWidth: '600px',
-                mx: 'auto',
-              }}
-            >
-              <Typography
-                sx={{
-                  fontSize: { xs: '0.95rem', md: '1.1rem' },
-                  fontWeight: 500,
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: 1,
-                }}
-              >
-                <Icon icon={FaQuoteLeft} size={14} style={{ opacity: 0.5 }} />
-                <Box component="span">
-                  Rated <strong>5 stars</strong> by thousands of users worldwide
-                </Box>
-              </Typography>
-            </Box>
+            <Typography color="text.secondary" sx={{ fontSize: '0.9rem' }}>
+              Free to download | iOS and Android
+            </Typography>
           </Box>
 
           <Box
@@ -426,9 +340,9 @@ const App = ({}: Props) => {
                       sx={{ fontSize: '1rem', lineHeight: 1.6 }}
                     >
                       Add TinnitusHelp.me widgets to your home screen: a daily
-                      tinnitus tip, a relaxing sound of the day, and your journal
-                      streak with today&apos;s level at a glance. Available in
-                      two sizes and refreshed every day.
+                      tinnitus tip, a relaxing sound of the day, and your
+                      journal streak with today&apos;s level at a glance.
+                      Available in two sizes and refreshed every day.
                     </Typography>
                   </div>
                 </div>
@@ -459,74 +373,6 @@ const App = ({}: Props) => {
             </FeaturesGrid>
           </FeaturesSection>
 
-          <ReviewsSection>
-            <SectionTitle subtitle="Join thousands of satisfied users who have found relief with TinnitusHelp.me">
-              What Our Users Say
-            </SectionTitle>
-
-            <ReviewsGrid>
-              {REVIEWS.map((review) => (
-                <ReviewCard key={review.name}>
-                  <div className="review-header">
-                    <div className="avatar">
-                      <Icon icon={FaUser} size={24} />
-                    </div>
-                    <Box>
-                      <Typography variant="subtitle1" fontWeight="bold">
-                        {review.name}
-                      </Typography>
-                      <Typography variant="body2" color="text.secondary">
-                        {review.location}
-                      </Typography>
-                    </Box>
-                  </div>
-
-                  <Box sx={{ mb: 2 }}>
-                    <Icon
-                      icon={FaQuoteLeft}
-                      size={20}
-                      style={{
-                        color: 'rgba(255, 255, 255, 0.3)',
-                        marginRight: '8px',
-                      }}
-                    />
-                    <Typography variant="body1">{review.text}</Typography>
-                  </Box>
-
-                  <div className="rating">
-                    <Rating
-                      value={review.rating}
-                      readOnly
-                      icon={<Icon icon={FaStar} />}
-                      emptyIcon={<Icon icon={FaStar} />}
-                    />
-                  </div>
-
-                  <Typography className="review-date">{review.date}</Typography>
-                </ReviewCard>
-              ))}
-            </ReviewsGrid>
-
-            <Box sx={{ mt: 4, textAlign: 'center' }}>
-              <Typography
-                variant="h5"
-                color="primary"
-                sx={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: 1,
-                  mb: 2,
-                }}
-              >
-                <Icon icon={FaStar} /> 4.9 out of 5 stars
-              </Typography>
-              <Typography variant="subtitle1" color="text.secondary">
-                Based on 1,000+ reviews from App Store and Google Play
-              </Typography>
-            </Box>
-          </ReviewsSection>
-
           <Box sx={{ textAlign: 'center', mb: 2 }}>
             <Typography color="text.secondary" sx={{ fontSize: '1rem' }}>
               Not sure which app is right for you?{' '}
@@ -546,9 +392,8 @@ const App = ({}: Props) => {
               Ready to Find Your Peace?
             </Typography>
             <Typography variant="h6" sx={{ mb: 3 }}>
-              Join thousands of users who have found relief with
-              TinnitusHelp.me. Download now and start your journey to a calmer
-              life today!
+              Free to download on iOS and Android. Keep your journal, listen to
+              calming sounds and read our guides in one place.
             </Typography>
             <Icon icon={FaChevronDown} className="bounce-arrow" size={24} />
 
