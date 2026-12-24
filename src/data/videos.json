@@ -2118,6 +2118,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "jungle-night-box-breathing",
+      "id": "ZRlCa7US3d4",
+      "kind": "session",
+      "title": "Jungle Night Sounds for Tinnitus - 1 Hour with Box Breathing",
+      "label": "Moonlight Calm, one hour",
+      "description": "An hour of jungle insects at night from Jungle Stillness, with a square to breathe by under a low moon. Breathe in for five, hold, breathe out for five and hold, or listen at your own pace.",
+      "uploadDate": "2026-12-24T14:26:46Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/jungle-night-box-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "jungle-stillness"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
