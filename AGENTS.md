@@ -24,6 +24,11 @@ social notification once it's live.
 
 Node deps via **yarn** (`yarn.lock` is the tracked lockfile; `package-lock.json` is git-ignored).
 
+**Keep one `sharp` version in `yarn.lock`.** `wrangler` (via `miniflare`) pins
+an exact one, so pin the same in `package.json`. Two versions install two
+libvips builds, which breaks `sharp` on the Linux deploy runner while a Mac
+build still passes (2026-12-25).
+
 ## Content model
 
 | Type | Files | Renders at |
