@@ -2136,6 +2136,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "mountain-stream-21-breathing",
+      "id": "wI_IYQMOVVc",
+      "kind": "session",
+      "title": "Mountain Stream Sounds for Tinnitus - 1 Hour with 2:1 Breathing",
+      "label": "Dreamy Lagoon, one hour",
+      "description": "An hour of fast, bright stream water from Water Sound Therapy, with a circle to breathe by under snow peaks at first light. Breathe in for four and out for eight, or listen at your own pace.",
+      "uploadDate": "2026-12-25T23:35:09Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/mountain-stream-21-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "water-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
