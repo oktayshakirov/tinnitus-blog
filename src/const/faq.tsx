@@ -110,7 +110,7 @@ export const SITE_FAQ: SiteFaqEntry[] = [
   {
     question: 'What types of sound therapy do you offer?',
     answer:
-      'Our Zen Collection is free to listen to and includes white noise, water sounds, bird and nature sounds, fire sounds, morning and evening soundscapes, notched sounds and more. Every collection streams on Spotify, Apple Music, YouTube Music, Amazon Music, Deezer and 30+ other platforms, and is also built into our app.',
+      'Our Zen Collection is free to listen to and includes white noise, water sounds, bird and nature sounds, fire sounds, morning and evening soundscapes, noise colors and more. Every collection streams on Spotify, Apple Music, YouTube Music, Amazon Music, Deezer and 30+ other platforms, and is also built into our app.',
     render: (
       <>
         Our{' '}
@@ -118,7 +118,7 @@ export const SITE_FAQ: SiteFaqEntry[] = [
           Zen Collection
         </Link>{' '}
         is free to listen to and includes white noise, water sounds, bird and nature sounds, fire sounds,
-        morning and evening soundscapes, notched sounds and more. Every
+        morning and evening soundscapes, noise colors and more. Every
         collection streams on Spotify, Apple Music, YouTube Music, Amazon Music,
         Deezer and 30+ other platforms, and is also built into our{' '}
         <Link href="/app" style={linkStyle}>
