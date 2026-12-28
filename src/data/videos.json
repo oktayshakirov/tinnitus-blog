@@ -2154,6 +2154,24 @@
       },
       "alsoOn": [],
       "placement": "auto"
+    },
+    {
+      "slug": "notched-8000-478-breathing",
+      "id": "bVFGw8i9A88",
+      "kind": "session",
+      "title": "Tinnitus Sound Therapy: 8000 Hz Notched White Noise - 1 Hour with 4-7-8 Breathing",
+      "label": "Notched White Noise 8000 Hz, one hour",
+      "description": "An hour of white noise with a narrow band around 8000 Hz taken out, and a circle to breathe by inside the gap. Breathe in for four, hold for seven and out for eight, or listen at your own pace.",
+      "uploadDate": "2026-12-28T21:38:20Z",
+      "duration": "PT1H",
+      "seconds": 3600,
+      "poster": "/images/videos/notched-8000-478-breathing.webp",
+      "target": {
+        "type": "zen",
+        "slug": "notched-sounds"
+      },
+      "alsoOn": [],
+      "placement": "auto"
     }
   ]
 }
